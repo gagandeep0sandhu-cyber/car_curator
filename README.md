@@ -1,4 +1,4 @@
-# Car Curator — Car Showcase Website
+# Car_Curator — Car Showcase Website
 
 Car Curator is a dark, responsive automotive showcase website for browsing cars by brand, category, year and model. The existing multi-page project has been preserved while the homepage has been converted to React.
 
